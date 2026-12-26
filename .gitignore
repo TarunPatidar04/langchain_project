@@ -1,6 +1,4 @@
 # Environment / secrets
-.env
-.env.* 
 
 # Python bytecode / caches
 __pycache__/
@@ -31,7 +29,6 @@ pip-delete-this-directory.txt
 .ipynb_checkpoints
 
 # IDEs / editors
-.vscode/
 .idea/
 *.sublime-workspace
 *.sublime-project
@@ -55,3 +52,5 @@ models/
 chromadb/
 .chroma/
 embeddings/
+config.bat
+node_modules
